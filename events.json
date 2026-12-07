@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T16:43:12.963630Z",
-  "event_count": 11,
+  "generated_at": "2026-12-07T16:46:32.849944Z",
+  "event_count": 10,
   "sources": [
     {
       "name": "Global Investigations Review",
@@ -341,28 +341,6 @@
       "url": "https://www.mias.org/",
       "flags": [],
       "summary": "Week-long arbitration programme in Miami supported by LCIA."
-    },
-    {
-      "id": "EVT-E4196078B9",
-      "title": "LCIA Tylney in Town Symposium in Miami",
-      "organiser": "LCIA",
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "city": "Miami",
-      "country": "United States",
-      "region": "North America",
-      "format": "In-person",
-      "topics": [
-        "Arbitration",
-        "Disputes",
-        "Networking"
-      ],
-      "audience": "Mixed",
-      "cost": "Paid",
-      "costDisplay": "Express interest",
-      "url": "https://www.lcia.org/events/2026-lcia-tylney-in-town-symposium-in-miami-389.aspx",
-      "flags": [],
-      "summary": "Interactive half-day symposium during Miami Arbitration Week, ending with cocktail reception."
     },
     {
       "id": "EVT-23D9F71C45",
