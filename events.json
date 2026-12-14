@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T16:46:32.849944Z",
-  "event_count": 10,
+  "generated_at": "2026-12-14T22:09:20.860469Z",
+  "event_count": 5,
   "sources": [
     {
       "name": "Global Investigations Review",
@@ -301,92 +301,6 @@
   ],
   "events": [
     {
-      "id": "EVT-3969F07435",
-      "title": "LCIA Tylney in Town Symposium in New York",
-      "organiser": "LCIA",
-      "start": "2026-11-01",
-      "end": "2026-11-30",
-      "city": "New York",
-      "country": "USA",
-      "region": "North America",
-      "format": "In-person",
-      "topics": [
-        "Arbitration",
-        "Disputes"
-      ],
-      "audience": "Mixed",
-      "cost": "Paid",
-      "costDisplay": "Express your interest here",
-      "url": "https://www.lcia.org/lcia-events/events_schedule.aspx",
-      "flags": [],
-      "summary": "Interactive symposium during New York Arbitration Week following LCIA's traditional format. Specific date in November to be confirmed."
-    },
-    {
-      "id": "EVT-90CB79F390",
-      "title": "Miami Arbitration Week",
-      "organiser": "Miami Arbitration Society",
-      "start": "2026-11-28",
-      "end": "2026-12-04",
-      "city": "Miami",
-      "country": "USA",
-      "region": "North America",
-      "format": "In-person",
-      "topics": [
-        "Arbitration",
-        "Disputes"
-      ],
-      "audience": "Mixed",
-      "cost": "Paid",
-      "costDisplay": "Further information",
-      "url": "https://www.mias.org/",
-      "flags": [],
-      "summary": "Week-long arbitration programme in Miami supported by LCIA."
-    },
-    {
-      "id": "EVT-23D9F71C45",
-      "title": "London Arbitration Week",
-      "organiser": "London Arbitration Week",
-      "start": "2026-11-30",
-      "end": "2026-12-04",
-      "city": "London",
-      "country": "UK",
-      "region": "UK",
-      "format": "In-person",
-      "topics": [
-        "Arbitration",
-        "Disputes"
-      ],
-      "audience": "Mixed",
-      "cost": "Paid",
-      "costDisplay": "Further information",
-      "url": "https://londonarbitrationweek.co.uk/",
-      "flags": [
-        "Flagship"
-      ],
-      "summary": "Major week-long arbitration event in London supported by LCIA."
-    },
-    {
-      "id": "EVT-54E577F899",
-      "title": "LCIA Symposium in London",
-      "organiser": "LCIA",
-      "start": "2026-12-01",
-      "end": "2026-12-01",
-      "city": "London",
-      "country": "England",
-      "region": "UK",
-      "format": "In-person",
-      "topics": [
-        "Arbitration",
-        "Disputes"
-      ],
-      "audience": "Senior",
-      "cost": "Paid",
-      "costDisplay": "Register your interest",
-      "url": "https://www.lcia.org/lcia-events/events_schedule.aspx",
-      "flags": [],
-      "summary": "Full-day symposium during London Arbitration Week following long-established LCIA tradition of open forum discussion. Topics submitted by delegates in advance."
-    },
-    {
       "id": "EVT-817D9350CB",
       "title": "LCIA Tylney in Town Symposium in London",
       "organiser": "LCIA",
@@ -406,28 +320,6 @@
       "url": "https://www.lcia.org/lcia-events/events_schedule.aspx",
       "flags": [],
       "summary": "Full-day symposium during London Arbitration Week following the long-established LCIA tradition of open forum discussion. Specific date within December to be confirmed."
-    },
-    {
-      "id": "EVT-9F79C7C67F",
-      "title": "LCIA Tylney in Town Symposium in London",
-      "organiser": "LCIA",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "city": "London",
-      "country": "United Kingdom",
-      "region": "UK",
-      "format": "In-person",
-      "topics": [
-        "Arbitration",
-        "Disputes",
-        "Networking"
-      ],
-      "audience": "Mixed",
-      "cost": "Paid",
-      "costDisplay": "Express interest",
-      "url": "https://www.lcia.org/lcia-events/events_schedule.aspx",
-      "flags": [],
-      "summary": "Full-day symposium during London Arbitration Week following the established LCIA tradition of open forum discussion."
     },
     {
       "id": "EVT-9BA1018AF6",
